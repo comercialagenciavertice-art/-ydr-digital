@@ -1,0 +1,15 @@
+ATUALIZAÇÃO DO YDR BOT — YDR DIGITAL
+
+1. Envie o arquivo ydr-bot.js para a raiz do repositório -ydr-digital (mesma pasta de index.html).
+2. Abra index.html no GitHub e toque no lápis para editar.
+3. Antes de </body>, adicione exatamente esta linha:
+   <script src="ydr-bot.js"></script>
+4. Clique em Commit changes e aguarde o GitHub Pages atualizar.
+5. Abra o site e atualize a página. Toque em ATIVAR VOZ para autorizar a fala.
+
+O novo arquivo oculta o botão antigo e cria o personagem completo. Não é necessário apagar manualmente o HTML antigo do robô.
+
+VOZ:
+O script tenta escolher uma voz em português com nome que indique voz masculina. Os navegadores não informam de forma padronizada o gênero de todas as vozes; se o Android não oferecer uma voz masculina em português, será usada uma voz em português disponível e o painel informará isso.
+
+O robô tem respostas programadas por palavras-chave; ainda não é uma IA conectada a um modelo de linguagem.
